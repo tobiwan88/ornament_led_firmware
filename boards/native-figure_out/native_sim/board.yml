@@ -1,0 +1,5 @@
+board:
+  extend: native_sim_not_yet
+  variants:
+    - name: "64more"
+      qualifier: "native_sim/64"
